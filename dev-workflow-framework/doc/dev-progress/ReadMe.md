@@ -13,7 +13,9 @@
 - 新项目初始化从零记录；已有真实进度必须保留，不因复用模板或换聊天清零。
 
 ## 开发进度 - 快照文件机制
-请遵循 [开发进度快照约定文件](./status-snapshot/ReadMe.md) 执行。
+
+请遵循[开发进度快照约定文件](status-snapshot/ReadMe.md)执行。
 
 ## 验收进度 - 快照文件机制
-请遵循 [验收进度快照约定文件](./acceptance-snapshot/ReadMe.md) 执行。
+
+请遵循[验收进度快照约定文件](acceptance-snapshot/ReadMe.md)执行。
