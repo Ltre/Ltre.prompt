@@ -17,3 +17,23 @@
 ## 复用说明
 
 当前规范、初始问答和核对清单是填写模板。请按本项目实际资料填写；“待填写”不表示有默认业务方案。已在实际使用中的原始问答与正式规范不应被模板覆盖，后续需求变化按 [AGENTS.md](../../../AGENTS.md) 留档。
+
+## 示例：生成开发计划的提示词
+
+```text
+问：
+	主文档：prompt/idea/master/完整需求与技术规范-v1.0.md
+
+	出此文档的来源：
+	
+		- prompt/idea/master/source 目录
+	
+		- https://chatgpt.com/g/g-p-6b0ed0b6e8d8819194bcb91bdba504fc-codex-cli-helper/c/6b0e9e30-289c-83ec-a25b-8d5e6c6aa663
+
+
+	根据以上提供的文档假定在使用 gpt-sol 6.1 max 执行1.5小时为一轮开发阶段，拆分出N轮开发的开发计划文档。
+	（N=50，这个可以改）
+	
+	保存计划文档到：prompt/routemap
+	
+```
